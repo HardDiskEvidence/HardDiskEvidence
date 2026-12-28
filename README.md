@@ -1,16 +1,19 @@
-## Hi there 👋
+<p align="center">
+  <img src="icon.png" alt="HardDiskEvidence Logo" width="128" />
+</p>
 
-<!--
-**HardDiskEvidence/HardDiskEvidence** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# HardDiskEvidence
 
-Here are some ideas to get you started:
+A lightweight Windows desktop application for tracking and managing your hard drive (HDD/SSD) inventory.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Features
+- Track drive labels, serial numbers (S/N), WWN/EUI, brand, capacity, and free space
+- Monitor drive health status, power-on count, and power-on hours
+- Keep notes and content descriptions for each drive
+- Dark and light theme support
+- Local JSON storage (no internet connection required)
+
+## Installation
+1. Go to the [Releases](https://github.com/HardDiskEvidence/HardDiskEvidence/releases) page.
+2. Download the latest **`HardDiskEvidence_Setup.exe`**.
+3. Run the installer (no administrator rights required).
