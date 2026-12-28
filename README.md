@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="icon.png" alt="HardDiskEvidence Logo" width="128" />
+  <img src="ico.jpeg" alt="HardDiskEvidence Logo" width="128" />
 </p>
 
 # HardDiskEvidence
